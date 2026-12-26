@@ -20,7 +20,7 @@ function newUser(d,body,extra){
  const u={id:randomUUID(),email,name:text(body.fullName,'Full name'),password:hash(pw),...extra};d.users.push(u);return u
 }
 const workspace=(name,description='')=>({id:randomUUID(),name,description,archived:false,createdAt:new Date().toISOString()})
-const cookie=(res,token,age)=>res.set('Set-Cookie',`sa=${token}; HttpOnly; SameSite=Strict; Path=/api; Max-Age=${age}${process.env.NODE_ENV==='production'?'; Secure':''}`)
+const cookie=(res,token,age)=>res.set('Set-Cookie',`sa=${token}; HttpOnly; SameSite=None; Path=/api; Max-Age=${age}${process.env.NODE_ENV==='production'?'; Secure':''}`)
 function start(d,u,res){
  const token=randomBytes(32).toString('hex')
  for(const [k,s] of Object.entries(d.sessions))if(s.expires<Date.now())delete d.sessions[k]
@@ -107,3 +107,4 @@ export function saveMember(req,res){
  if(target)Object.assign(target,{role,workspaces});else newUser(d,b,{org:org.id,role,workspaces})
  save(d);res.json({ok:true})
 }
+

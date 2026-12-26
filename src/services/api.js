@@ -2,7 +2,7 @@ const BASE=import.meta.env.VITE_API_URL||'/api'
 let workspace=''
 export const useWorkspace=id=>{workspace=id}
 async function request(path,options={}){
- options={...options,headers:{'x-sa':'1',...(workspace&&{'x-workspace':workspace}),...options.headers}}
+ options={...options,credentials:'include',headers:{'x-sa':'1',...(workspace&&{'x-workspace':workspace}),...options.headers}}
  let res
  try{res=await fetch(BASE+path,options)}catch{throw new Error('Cannot reach the API. Is the server running?')}
  if(!res.ok)throw new Error((await res.json().catch(()=>({}))).error||`Server returned ${res.status}. Is the API running?`)
@@ -21,3 +21,4 @@ export const imageUrl=(kind,meta)=>meta?`${BASE}/images/${kind}?v=${meta.v}`:nul
 export const call=(path,body,method='POST')=>request(path,body===undefined?{method:'GET'}:{method,headers:{'content-type':'application/json'},body:JSON.stringify(body)}).then(json)
 export const upload=(path,fields)=>{const f=new FormData();for(const [k,v] of Object.entries(fields))f.append(k,v);return request(path,{method:'POST',body:f}).then(json)}
 export const download=async(path,name)=>{const url=URL.createObjectURL(await request(path).then(r=>r.blob()));Object.assign(document.createElement('a'),{href:url,download:name}).click();setTimeout(()=>URL.revokeObjectURL(url),1000)}
+
