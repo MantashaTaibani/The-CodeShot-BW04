@@ -57,3 +57,13 @@ Use HTTPS with `NODE_ENV=production`, set `TRUST_PROXY=1` behind a reverse proxy
 - Notification read state is kept in the browser.
 - No TypeScript or configured linter. Frontend has no automated tests in the repository.
 - `secureaudit/` is an older copy of the frontend that the app does not use. It was left untouched.
+<img width="1920" height="1020" alt="Screenshot 2026-12-26 190147" src="https://github.com/user-attachments/assets/92d6f335-44b7-4120-a1d3-09b03a8bc280" />
+<img width="1920" height="1020" alt="Screenshot 2026-12-26 190107" src="https://github.com/user-attachments/assets/42866e19-d815-4406-8e1a-996a4a8cc087" />
+<img width="1920" height="1020" alt="Screenshot 2026-12-26 190045" src="https://github.com/user-attachments/assets/1bc1e29b-9491-4605-afd3-abd68e128f0f" />
+<img width="1920" height="1020" alt="Screenshot 2026-12-26 190035" src="https://github.com/user-attachments/assets/30c46b6e-5572-4cf2-abf7-de4cb3010be9" />
+<img width="1920" height="1020" alt="Screenshot 2026-12-26 184002" src="https://github.com/user-attachments/assets/57525f08-56f0-4615-9272-35e64e965a3d" />
+<img width="1920" height="1020" alt="Screenshot 2026-12-26 183801" src="https://github.com/user-attachments/assets/93723efc-2142-4394-939e-51f3574d1dac" />
+<img width="1920" height="1020" alt="Screenshot 2026-12-26 183730" src="https://github.com/user-attachments/assets/10bf1d4c-6d28-4803-a3eb-140d383f4f53" />
+<img width="1920" height="1020" alt="Screenshot 2026-12-26 183719" src="https://github.com/user-attachments/assets/380ec5fe-5363-48b8-872b-8a1a8c4496d5" />
+<img width="1920" height="1020" alt="Screenshot 2026-12-26 151518" src="https://github.com/user-attachments/assets/c1011ef7-7d93-48ec-bae0-5645b1418224" />
+<img width="1920" height="1020" alt="Screenshot 2026-12-26 115704" src="https://github.com/user-attachments/assets/1b955849-7064-44a9-bc5b-a31476b685b1" />
