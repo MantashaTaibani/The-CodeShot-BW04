@@ -1,0 +1,1 @@
+{"system":"web-demo-01","passwordPolicy":{"minLength":8,"lockoutThreshold":0},"accessControl":{"mfaForAdmins":false,"defaultAccountsEnabled":false,"publicAdminInterface":true},"securityHeaders":{"X-Content-Type-Options":"nosniff"},"encryption":{"atRest":true,"tlsMinVersion":"1.0"},"logging":{"enabled":true,"retentionDays":90}}

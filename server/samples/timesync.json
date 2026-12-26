@@ -1,0 +1,3 @@
+[{"host":"app-demo-01","source":"samay1.nic.in","status":"synchronized","offsetMs":12,"lastSync":"2026-12-25T10:00:00Z"},
+{"host":"db-demo-01","source":"pool.ntp.org","status":"synchronized","offsetMs":40,"lastSync":"2026-12-25T10:00:00Z"},
+{"host":"app-demo-07","source":"","status":"unsynchronized","offsetMs":5400,"lastSync":"2026-12-20T10:00:00Z"}]

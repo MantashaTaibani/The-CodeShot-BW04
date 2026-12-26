@@ -1,0 +1,1 @@
+{"name":"secureaudit-server","private":true,"type":"module","scripts":{"start":"node src/index.js","dev":"node --watch src/index.js","test":"node --test","platform-admin":"node scripts/platform-admin.js"},"dependencies":{"csv-parse":"^7.0.3","express":"^4.21.2","multer":"^2.0.2","pdfkit":"^0.15.2"}}

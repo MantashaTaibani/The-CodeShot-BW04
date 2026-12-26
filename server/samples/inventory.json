@@ -1,0 +1,3 @@
+[{"asset":"crm-demo","owner":"Sales Ops","classification":"confidential","containsPersonalData":true,"retentionDays":730,"purpose":"Customer support","encrypted":true},
+{"asset":"s3-demo-archive","owner":"","classification":"","containsPersonalData":true,"encrypted":false},
+{"asset":"wiki-demo","owner":"IT","classification":"internal","containsPersonalData":false,"retentionDays":365}]
