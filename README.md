@@ -65,5 +65,4 @@ Use HTTPS with `NODE_ENV=production`, set `TRUST_PROXY=1` behind a reverse proxy
 <img width="1920" height="1020" alt="Screenshot 2026-12-26 183801" src="https://github.com/user-attachments/assets/93723efc-2142-4394-939e-51f3574d1dac" />
 <img width="1920" height="1020" alt="Screenshot 2026-12-26 183730" src="https://github.com/user-attachments/assets/10bf1d4c-6d28-4803-a3eb-140d383f4f53" />
 <img width="1920" height="1020" alt="Screenshot 2026-12-26 183719" src="https://github.com/user-attachments/assets/380ec5fe-5363-48b8-872b-8a1a8c4496d5" />
-<img width="1920" height="1020" alt="Screenshot 2026-12-26 151518" src="https://github.com/user-attachments/assets/c1011ef7-7d93-48ec-bae0-5645b1418224" />
 <img width="1920" height="1020" alt="Screenshot 2026-12-26 115704" src="https://github.com/user-attachments/assets/1b955849-7064-44a9-bc5b-a31476b685b1" />
